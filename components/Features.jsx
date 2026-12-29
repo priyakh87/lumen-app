@@ -1,12 +1,12 @@
 'use client'
 
-import { ShieldCheck, Zap, Star } from "lucide-react";
+import { ShieldCheck, Zap, CalendarClock } from "lucide-react";
 
 export default function Features() {
   const items = [
     { icon: Zap, title: 'Instant confirmation', text: 'Real-time slot locking so no double bookings, ever.' },
     { icon: ShieldCheck, title: 'Private by default', text: 'Your details stay yours. Simple and secure.' },
-    { icon: Star, title: 'Loved by clients', text: 'A smooth experience from first click to reminder.' },
+    { icon: CalendarClock, title: 'Easy to reschedule', text: 'Pick a new time and your booking updates.' },
   ]
   return (
     <section id="features" className="px-6 py-16">

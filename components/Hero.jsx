@@ -37,9 +37,9 @@ export default function Hero({ onStart }) {
         </div>
         <div className='hero-animate-item hero-animate-delay-5 mt-16 grid grid-cols-3 gap-4 max-w-2xl mx-auto'>
           {[
-            { k: "2,400+", v: "sessions booked" },
-            { k: "4.9★", v: "average rating" },
-            { k: "<30s", v: "to schedule" },
+            { k: "4 steps", v: "from service to confirmed" },
+            { k: "Synced", v: "with Google Calendar" },
+            { k: "24/7", v: "online booking" },
           ].map((s, i) => (
             <div key={i} className='glass-subtle rounded-2xl px-4 py-4'>
               <div className='text-2xl md:text-3xl font-semibold text-fg'>
